@@ -172,7 +172,7 @@ macro_rules! new {
 mod tests {
     use core::fmt::Debug;
 
-    use crate::{self as const_int, exts::I32Ext, ConstIsize, MaybeConst};
+    use crate::{self as const_int, ConstIsize, MaybeConst, exts::I32Ext};
 
     fn check<T: Eq + Debug>(c: impl MaybeConst<T>, expected: T) {
         assert_eq!(c.get(), expected);
